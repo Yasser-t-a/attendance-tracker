@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rollbook is a simple class attendance tool. Create a class, add students, record P, L, or A, and track absences against your class limit.">
+  <meta name="theme-color" content="#f5f1e6">
+  <title>Rollbook — Simple student attendance</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#main" id="brand-link" aria-label="Rollbook home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <rect x="6" y="4" width="20" height="24" rx="4" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M11 12.5h10M11 17h7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M17.5 23.5l2.2 2.2 4.4-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">Rollbook</span>
+      </a>
+      <div class="header-actions" id="header-actions"></div>
+    </div>
+  </header>
+
+  <div id="app" aria-live="off">
+    <main id="main" class="loading-screen">
+      <div class="loading-mark" aria-hidden="true"></div>
+      <p>Opening Rollbook…</p>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="false"></div>
+
+  <noscript>
+    <div class="noscript-card">
+      <h1>Rollbook needs JavaScript</h1>
+      <p>Turn on JavaScript in your browser to create a class and take attendance.</p>
+    </div>
+  </noscript>
+</body>
+</html>

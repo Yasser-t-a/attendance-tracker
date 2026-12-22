@@ -1,0 +1,11 @@
+{
+  "name": "rollbook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple student attendance register with class passwords and absence limits.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --config wrangler.toml --ip 0.0.0.0 --port 3000",
+    "dev:local": "wrangler dev --config wrangler.toml --ip 127.0.0.1 --port 8787"
+  }
+}

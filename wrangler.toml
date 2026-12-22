@@ -1,0 +1,14 @@
+# Local development only. The Sites deployment uses freebuff-site.json.
+name = "rollbook-local"
+main = "src/worker.js"
+compatibility_date = "2026-10-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "none"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rollbook-local"
+database_id = "local"
